@@ -216,8 +216,8 @@
 
       // Valid code?
       if (!VALID_CODES.includes(code)) {
-        messageEl.textContent = "Invalid code. You lose 10 seconds.";
-        remainingSeconds = Math.max(0, remainingSeconds - 10);
+        messageEl.textContent = "Invalid code. You lose 20 seconds.";
+        remainingSeconds = Math.max(0, remainingSeconds - 20);
         updateTimerDisplay();
         saveTimer();
         document.getElementById("failureSound").play();
@@ -335,6 +335,7 @@
 
 </body>
 </html>
+
 
 
 
